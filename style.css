@@ -174,3 +174,5 @@ details.more[open] summary{margin-bottom:16px}
 .split img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:2px}
 .split p{margin:0 0 12px;color:var(--body)}
 @media (max-width:760px){.split{grid-template-columns:1fr;gap:24px}.split figure{max-width:360px}}
+.vid{display:flex;flex-direction:column}
+.vid .thumb{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;margin-top:auto;padding-top:16px;box-sizing:content-box;border-radius:2px}

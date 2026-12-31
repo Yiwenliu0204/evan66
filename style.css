@@ -46,7 +46,8 @@ section{scroll-margin-top:72px}
 .hero{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:64px;align-items:center;padding-top:88px;padding-bottom:88px}
 .hero h1{font-size:50px;line-height:1.35;margin-bottom:24px}
 .portrait{margin:0}
-.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:2px}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.portrait figcaption{text-align:center}
 .portrait figcaption{margin-top:12px;font-size:13px;color:var(--muted)}
 .btns{display:flex;gap:16px;flex-wrap:wrap}
 .btn{display:inline-block;padding:14px 28px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;border-radius:4px}

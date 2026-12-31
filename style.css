@@ -155,3 +155,22 @@ details.more[open] summary{margin-bottom:16px}
   .trio{grid-template-columns:1fr}
   .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* text-only workshop page */
+.part{padding:0 0 56px;margin-bottom:56px;border-bottom:1px solid var(--line)}
+.part .no{font-family:var(--serif);font-size:15px;color:var(--accent);font-weight:700;letter-spacing:.1em;margin:0 0 8px}
+.part h2{font-size:28px;line-height:1.5;margin-bottom:16px}
+.part>p{margin:0 0 12px;color:var(--body);max-width:44em}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px}
+.cards div{background:var(--band);border-top:2px solid var(--accent);padding:18px 20px}
+.cards b{display:block;font-family:var(--serif);font-size:18px;margin-bottom:6px;color:var(--ink)}
+.cards span{font-size:15px;color:var(--body)}
+.flow{list-style:none;counter-reset:f;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+.flow li{counter-increment:f;border-top:2px solid var(--ink);padding-top:12px;color:var(--body);font-size:15px}
+.flow li::before{content:counter(f,decimal-leading-zero);display:block;font-family:var(--serif);font-weight:700;color:var(--accent);font-size:20px;margin-bottom:4px}
+.flow b{display:block;color:var(--ink);font-size:16px}
+.split{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:start}
+.split figure{margin:0}
+.split img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:2px}
+.split p{margin:0 0 12px;color:var(--body)}
+@media (max-width:760px){.split{grid-template-columns:1fr;gap:24px}.split figure{max-width:360px}}
